@@ -26,4 +26,4 @@ Many other option, you can find easily in the code !!! 💇 💻 👨‍💻
 
 ## 2. Other option
 
-The other option are in your own responsability !!! 🤣 
+The other option are in the code !!! 🤣 
